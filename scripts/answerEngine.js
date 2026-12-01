@@ -19,5 +19,5 @@ export function findAnswer(question) {
     }
   }
 
-  return "Hey, listen! We don't answer custom questions unless you're an admin. Please answer the questions people asked this week below.";
+  return "Hey, listen. We don't answer custom questions unless you're an admin. Please answer the questions people asked this week below.";
 }
