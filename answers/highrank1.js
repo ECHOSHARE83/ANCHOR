@@ -1,5 +1,5 @@
 export default {
-  search: ["The high ranks of being a B-R-O-K-E-N-S-O-U-L"],
+  search: ["is the B-R-O-K-E-N-S-O-U-L Rank one of the dangerous ranks and why?"],
   question: "is the B-R-O-K-E-N-S-O-U-L Rank one of the dangerous ranks and why?",
   color: "red",
   answer: `Yes, the B-R-O-K-E-N-S-O-U-L rank is easily one of the highest-class ranks. It is judged based on overall performance and places its members far above any standard Gen rank.
