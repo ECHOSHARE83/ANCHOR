@@ -1,5 +1,5 @@
 export default {
-  search: ["Dose Tofu and Vextra Hate each other?."],
+  search: ["Dose tofu and vextra hate each other?","Dose Tofu and Vextra Hate each other?."],
   question: "Dose Tofu and Vextra Hate each other?.",
   color: "pink",
  answer: ` No, Vextra and Tofu does not hate each other. In Fact. It's quite the opposite

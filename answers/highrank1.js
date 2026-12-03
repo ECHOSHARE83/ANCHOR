@@ -1,5 +1,5 @@
 export default {
-  search: ["is the B-R-O-K-E-N-S-O-U-L Rank one of the dangerous ranks and why?"],
+  search: ["s the B-R-O-K-E-N-S-O-U-L  one of the worst ranks?", "is the B-R-O-K-E-N-S-O-U-L Rank one of the dangerous ranks and why?"],
   question: "is the B-R-O-K-E-N-S-O-U-L Rank one of the dangerous ranks and why?",
   color: "red",
   answer: `Yes, the B-R-O-K-E-N-S-O-U-L rank is easily one of the highest-class ranks. It is judged based on overall performance and places its members far above any standard Gen rank.
